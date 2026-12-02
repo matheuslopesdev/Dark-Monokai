@@ -2,7 +2,7 @@
     "name": "dark-plus-monokai",
     "displayName": "Dark+ Monokai",
     "description": "The Dark+ workbench with Monokai syntax colors. Familiar VS Code chrome, classic Monokai code.",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "publisher": "matheuslopesdev",
     "license": "MIT",
     "icon": "icon.png",
